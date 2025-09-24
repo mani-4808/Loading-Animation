@@ -1,0 +1,30 @@
+.double-frame {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  margin: 350px auto;
+  
+}
+
+.double-frame div {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  border: 10px solid red;
+  /* animation: spinFrames 1.5s linear infinite; */
+  animation-name:spinFrames;
+  animation-duration: 1s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.double-frame div:nth-child(2) {
+  border-color:black;
+  animation-direction: reverse;
+}
+
+@keyframes spinFrames {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
